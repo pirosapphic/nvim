@@ -72,6 +72,42 @@ snippet ;sssec "subsubsection" iA
 $0
 endsnippet
 
+snippet ;thm "theorem" iA
+\\begin\{thm\}
+	${0:${VISUAL:}}
+\\end\{thm\}
+endsnippet
+
+snippet ;lem "lemma" iA
+\\begin\{lem\}
+	${0:${VISUAL:}}
+\\end\{lem\}
+endsnippet
+
+snippet ;def "definition" iA
+\\begin\{defn\}
+	${0:${VISUAL:}}
+\\end\{defn\}
+endsnippet
+
+snippet ;ex "example" iA
+\\begin\{ex\}[$1]
+	${0:${VISUAL:}}
+\\end\{ex\}
+endsnippet
+
+snippet ;rmk "remark" iA
+\\begin\{rmk\}
+	${0:${VISUAL:}}
+\\end\{rmk\}
+endsnippet
+
+snippet ;obs "observation" iA
+\\begin\{obs\}
+	${0:${VISUAL:}}
+\\end\{obs\}
+endsnippet
+
 snippet ;box "makes simple box" iA
 \\noindent\\fbox\{%
 	\\parbox\{\\textwidth\}\{%
@@ -123,7 +159,7 @@ snippet ;bm "big math visual" iA
 endsnippet
 
 snippet ;mm "inline math visual" iA
-\$${1:${VISUAL:}}\$$0
+\\(${1:${VISUAL:}}\\)$0
 endsnippet
 
 context "math()"
